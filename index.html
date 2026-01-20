@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Azure Static Web App Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎉 Azure Static Web App - LIVE!</h1>
+        <p class="subtitle">CloudStack OS Deployment Test</p>
+        
+        <div class="card">
+            <h2>✅ Deployment Successful</h2>
+            <p>This site was deployed to Azure Static Web Apps via:</p>
+            <ul>
+                <li>Created with CloudStack Azure adapter</li>
+                <li>Pushed to GitHub</li>
+                <li>Auto-deployed by Azure</li>
+                <li>Hosted in West Europe region</li>
+            </ul>
+        </div>
+        
+        <div class="card">
+            <h2>📊 Test Results</h2>
+            <p><strong>Platform:</strong> Azure Static Web Apps</p>
+            <p><strong>Region:</strong> West Europe</p>
+            <p><strong>Status:</strong> <span class="status-live">LIVE</span></p>
+            <p><strong>Deployed:</strong> <span id="timestamp"></span></p>
+        </div>
+        
+        <footer>
+            <p>Powered by CloudStack OS | Azure Static Web Apps</p>
+        </footer>
+    </div>
+    
+    <script>
+        document.getElementById('timestamp').textContent = new Date().toLocaleString();
+    </script>
+</body>
+</html>
